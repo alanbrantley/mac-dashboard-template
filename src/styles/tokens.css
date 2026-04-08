@@ -1,0 +1,44 @@
+/* Design Tokens — dark glass palette
+ * Accent color is one variable swap: change --accent + the two rgba variants below it.
+ * Everything else derives from these tokens automatically.
+ */
+:root {
+  /* Backgrounds — semi-transparent for macOS vibrancy */
+  --bg: rgba(8, 8, 10, 0.82);
+  --surface: rgba(15, 15, 18, 0.72);
+  --surface-raised: rgba(21, 21, 24, 0.78);
+  --surface-bright: rgba(26, 26, 30, 0.84);
+
+  /* Glass tokens */
+  --glass-blur: 20px;
+  --glass-border: 1px solid rgba(255, 255, 255, 0.055);
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.28);
+
+  /* Borders */
+  --border: #222228;
+  --border-subtle: #16161A;
+
+  /* Text */
+  --text-primary: #E8E8EC;
+  --text-secondary: #87878F;
+  --text-muted: #4E4E56;
+
+  /* Accent — default orange. Change these 4 lines to retheme the entire app. */
+  --accent: #E87040;
+  --accent-soft: rgba(232, 112, 64, 0.15);
+  --accent-glow: rgba(232, 112, 64, 0.06);
+  --accent-bright: #F28A5E;
+
+  /* Status colors */
+  --green: #3ECF6E;
+  --green-soft: rgba(62, 207, 110, 0.12);
+  --yellow: #EAB308;
+  --yellow-soft: rgba(234, 179, 8, 0.12);
+  --red: #EF4444;
+  --blue: #60A5FA;
+
+  /* Typography */
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'DM Sans', -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', monospace;
+}

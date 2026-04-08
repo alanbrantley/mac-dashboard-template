@@ -1,0 +1,609 @@
+/* Component Styles — dark glass design system */
+
+/* ── App Shell ──────────────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────── */
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: var(--surface-raised);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 1.25rem 0;
+}
+
+.sidebar-section {
+  padding: 0 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-label {
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  padding: 0 0.5rem;
+}
+
+.sidebar-item {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 5px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.15s;
+  user-select: none;
+}
+
+.sidebar-item:hover {
+  background: var(--surface-bright);
+}
+
+.sidebar-item.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.sidebar-item .icon {
+  font-size: 0.7rem;
+  width: 1.2rem;
+  text-align: center;
+  opacity: 0.6;
+}
+
+.sidebar-item.active .icon {
+  opacity: 1;
+}
+
+/* ── Main Content Area ───────────────────────────────────────── */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg);
+}
+
+/* ── View Header ─────────────────────────────────────────────── */
+.view-header {
+  padding: 1.5rem 2rem 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 1.25rem;
+}
+
+.view-header h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.view-header .subtitle {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+/* ── Overview / Dashboard ────────────────────────────────────── */
+.dash-main {
+  padding: 1.5rem 2rem;
+  overflow: hidden;
+}
+
+.dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+}
+
+.dash-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.dash-date {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.dash-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.dash-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.dash-section-title {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+
+.dash-list {
+  list-style: none;
+}
+
+.dash-list li {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 0.35rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.dash-list li:last-child {
+  border-bottom: none;
+}
+
+.dash-list .check {
+  color: var(--green);
+  font-size: 0.7rem;
+}
+
+.dash-list .arrow {
+  color: var(--accent);
+  font-size: 0.7rem;
+}
+
+/* ── Status Card ─────────────────────────────────────────────── */
+.status-card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 1rem 1.15rem;
+}
+
+.status-card-label {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.status-card-value {
+  font-family: var(--mono);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.status-card-value.green { color: var(--green); }
+.status-card-value.orange { color: var(--accent); }
+.status-card-value.red { color: var(--red); }
+.status-card-value.yellow { color: var(--yellow); }
+
+.status-card-sub {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+/* ── Chip ────────────────────────────────────────────────────── */
+.chip {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 4px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.chip.active {
+  border-color: var(--accent-soft);
+  color: var(--accent);
+  background: var(--accent-glow);
+}
+
+.chip.dim {
+  color: var(--text-muted);
+  border-color: transparent;
+}
+
+/* ── Section Label ───────────────────────────────────────────── */
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.section-label span {
+  color: var(--accent);
+}
+
+/* ── Status Row (pass / warn / fail indicator) ───────────────── */
+.diag-body {
+  padding: 1.5rem 2rem 2rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.9;
+}
+
+.diag-section {
+  margin-bottom: 1.25rem;
+}
+
+.diag-section-title {
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.diag-row {
+  color: var(--text-secondary);
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.diag-row::before {
+  position: absolute;
+  left: 0;
+  font-size: 0.72rem;
+}
+
+.diag-row.pass::before {
+  content: '✓';
+  color: var(--green);
+}
+
+.diag-row.warn::before {
+  content: '!';
+  color: var(--yellow);
+  font-weight: 600;
+}
+
+.diag-row.fail::before {
+  content: '×';
+  color: var(--red);
+}
+
+.diag-row .hl {
+  color: var(--accent);
+}
+
+/* ── Summary Bar ─────────────────────────────────────────────── */
+.summary-bar {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.7rem;
+}
+
+.diag-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.diag-stat .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.diag-stat .dot.g { background: var(--green); }
+.diag-stat .dot.y { background: var(--yellow); }
+.diag-stat .dot.r { background: var(--red); }
+
+.diag-stat span {
+  color: var(--text-secondary);
+}
+
+/* ── Health dot ──────────────────────────────────────────────── */
+.health-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px rgba(62, 207, 110, 0.5);
+  animation: pulse 2s ease infinite;
+  display: inline-block;
+}
+
+/* ── List Item ───────────────────────────────────────────────── */
+.list-item {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 0.35rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+/* ── Glass utility ───────────────────────────────────────────── */
+.glass {
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  box-shadow: var(--glass-shadow);
+}
+
+/* ── App Window chrome ───────────────────────────────────────── */
+.app-window {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+}
+
+.app-titlebar {
+  display: flex;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--border);
+  gap: 0.5rem;
+}
+
+.app-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.app-dot.r { background: #FF5F57; }
+.app-dot.y { background: #FEBC2E; }
+.app-dot.g { background: #28C840; }
+
+.app-titlebar-text {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  margin-left: 0.5rem;
+  flex: 1;
+  text-align: center;
+}
+
+/* ── Detail View (two-panel: item list + content) ────────────── */
+.detail-shell {
+  display: flex;
+  height: 100%;
+}
+
+.detail-list {
+  width: 190px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  padding: 1.25rem 0;
+  background: var(--surface);
+  overflow-y: auto;
+}
+
+.detail-list-label {
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-list-item {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  padding: 0.4rem 1rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+.detail-list-item:hover {
+  background: var(--surface-bright);
+}
+
+.detail-list-item.active {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.detail-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem 2rem;
+}
+
+.detail-header {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.detail-subtitle {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.detail-meta-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.detail-meta-card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.detail-meta-label {
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.detail-meta-value {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.detail-body {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+
+.detail-body-label {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-body-text {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  line-height: 1.85;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ── Settings View ───────────────────────────────────────────── */
+.settings-body {
+  padding: 1.5rem 2rem;
+}
+
+.settings-section {
+  margin-bottom: 2rem;
+}
+
+.settings-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.78rem;
+}
+
+.settings-row:last-child {
+  border-bottom: none;
+}
+
+.settings-label {
+  width: 140px;
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+}
+
+.settings-value {
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  line-height: 1.6;
+}
+
+.settings-value.mono {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+}
+
+.settings-hint {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+}
+
+/* ── Action button ───────────────────────────────────────────── */
+.action-btn {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+  padding: 0.45rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+
+.action-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Loading / spinner ───────────────────────────────────────── */
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+  display: inline-block;
+}
